@@ -4,7 +4,7 @@ This is a wiki for the terraltair's assembler, for now.
 
 More documentation may be coming in the future.
 
-## Table of contents:
+## Table of contents
 - Assembler
   - General syntax
     - Instructions
