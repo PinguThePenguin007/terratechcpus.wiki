@@ -1,3 +1,21 @@
-Welcome to the terraltair wiki!
+# Welcome to the terraltair wiki!
 
-WIP
+This is a wiki for the terraltair's assembler, for now. 
+
+More documentation may be coming in the future.
+
+## Table of contents:
+- Assembler
+  - General syntax
+    - Instructions
+    - Line breaks
+    - Comments
+    - Label system
+  - Modes of operation
+    - DATA mode
+    - ALU mode
+    - IO mode 
+    - CPU mode
+  - CLI interface
+    - Debug mode
+    - Output modes
