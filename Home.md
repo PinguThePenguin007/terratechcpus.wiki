@@ -7,15 +7,15 @@ More documentation may be coming in the future.
 ## Table of contents
 - Assembler
   - General syntax
-    - Instructions
-    - Line breaks
-    - Comments
-    - Label system
+    - [Instructions](https://github.com/PinguThePenguin007/terraltair/wiki/Instructions)
+    - [Line breaks]
+    - [Comments]
+    - [Label system]
   - Modes of operation
-    - DATA mode
-    - ALU mode
-    - IO mode 
-    - CPU mode
+    - [DATA mode]
+    - [ALU mode]
+    - [IO mode]
+    - [CPU mode]
   - CLI interface
-    - Debug mode
-    - Output modes
+    - [Debug mode]
+    - [Output modes]
