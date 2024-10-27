@@ -10,7 +10,7 @@ More documentation may be coming in the future.
     - [Instructions](https://github.com/PinguThePenguin007/terraltair/wiki/Instructions)
     - [Label system](https://github.com/PinguThePenguin007/terraltair/wiki/Label-system)
     - [Line breaks and comments](https://github.com/PinguThePenguin007/terraltair/wiki/Line-breaks-and-comments)
-    -
+
   - Modes of operation
     - [DATA mode]
     - [ALU mode]
