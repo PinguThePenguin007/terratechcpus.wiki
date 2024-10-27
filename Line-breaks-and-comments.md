@@ -11,7 +11,7 @@ stack;
 value 2
 ```
 
-Breaks are allowed anywhere as long as they don't split words in two.
+Breaks are allowed anywhere in the instruction as long as they don't split words in two.
 
 ## Comments
 
