@@ -11,7 +11,7 @@ More documentation may be coming in the future.
     - [Label system](https://github.com/PinguThePenguin007/terraltair/wiki/Label-system)
     - [Line breaks and comments](https://github.com/PinguThePenguin007/terraltair/wiki/Line-breaks-and-comments)
   - Modes of operation
-    - [DATA mode (Value load & transfer, stack manipulation)]
+    - [DATA mode (Value load & transfer, stack manipulation)](https://github.com/PinguThePenguin007/terraltair/wiki/DATA-mode)
     - [ALU mode (Arithmetic, logic, jumps)]
-    - [IO mode (Read, write, pulse clock to/from modules)]
-    - [CPU mode (Halt,reset, NOP)]
+    - [IO mode (Read, write, pulse clock to/from modules)](https://github.com/PinguThePenguin007/terraltair/wiki/IO-mode)
+    - [CPU mode (Halt, reset, NOP)](https://github.com/PinguThePenguin007/terraltair/wiki/CPU-mode)
