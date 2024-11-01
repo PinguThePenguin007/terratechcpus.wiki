@@ -15,3 +15,7 @@ More documentation may be coming in the future.
     - [ALU mode (Arithmetic, logic, jumps)]
     - [IO mode (Read, write, pulse clock to/from modules)](https://github.com/PinguThePenguin007/terraltair/wiki/IO-mode)
     - [CPU mode (Halt, reset, NOP)](https://github.com/PinguThePenguin007/terraltair/wiki/CPU-mode)
+
+## Wow, this is horrible!
+I'm unsatisfied with how the assembler currently works, so i may start working on a new version if i feel like it. :P 
+For now, please don't be afraid to [reach out to me](https://github.com/PinguThePenguin007/terraltair#contact-me) for help!
