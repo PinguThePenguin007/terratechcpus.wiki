@@ -2,7 +2,7 @@
 IO mode is used to interact with one of the 8 modules that may be attached to the unit.
 
 ## Identification
-The 8 modules can be either identified with numbers of range 0-7 (any base may be used), or the color of their plug in the unit's IO interface:
+The 8 modules can be either identified with numbers of range 0-7 (any base may be used), or the color of their plug on the unit's IO interface:
 
 ```
    RED = 0
