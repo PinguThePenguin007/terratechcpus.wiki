@@ -12,7 +12,7 @@ More documentation may be coming in the future.
     - [Line breaks and comments](https://github.com/PinguThePenguin007/terraltair/wiki/Line-breaks-and-comments)
   - Modes of operation
     - [DATA mode (Value load & transfer, stack manipulation)](https://github.com/PinguThePenguin007/terraltair/wiki/DATA-mode)
-    - [ALU mode (Arithmetic, logic, jumps)]
+    - [ALU mode (Arithmetic, logic, jumps)](https://github.com/PinguThePenguin007/terraltair/wiki/ALU-mode)
     - [IO mode (Read, write, pulse clock to/from modules)](https://github.com/PinguThePenguin007/terraltair/wiki/IO-mode)
     - [CPU mode (Halt, reset, NOP)](https://github.com/PinguThePenguin007/terraltair/wiki/CPU-mode)
 
