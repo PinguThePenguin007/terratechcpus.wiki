@@ -14,6 +14,16 @@ ORANGE = 4
   PINK = 6
 PURPLE = 7
 ```
+
+### Plug pinout
+
+```
+Red wire - data to be written into module
+Blue wire - data to be read from module
+Green wire - set to 1 if writing into module
+Yellow wire - share CPU clock with module (if enabled)
+```
+
 ## Read
 Read a value from a module and write it into a register.
 
