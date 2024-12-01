@@ -68,10 +68,10 @@ Directly write a value of range 0-255 into a module.
 
 ```
 IO write direct <addr> <value>
-IO <value> = > <addr>
+IO > <addr> = <value>
 
 IO write direct yellow 42
-IO 0xff = > red
+IO > red = 0xff 
 ```
 
 ## Pulse clock
