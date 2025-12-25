@@ -30,7 +30,7 @@ The syntax definition starts with (any amount of) space symbols, followed by the
  <mnemo> <op> <op>   ; opa gangnam style           (sorry)
 ```
 
-*See the [instructions]() page for the definitive list of all available instructions and explanations of their function.*
+*See the [instructions](https://github.com/PinguThePenguin007/terratechcpus/wiki/%5BGB%5D-Instructions) page for the definitive list of all available instructions and explanations of their function.*
 
 
 
